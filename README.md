@@ -1,4 +1,4 @@
-# Flappy Bird BC
+# Flappy Bird 
 
 ## About
 
